@@ -6,7 +6,7 @@ import { getAllPosts } from "./lib/posts";
 
 const bringUpUrl = "/laser#power-and-first-firmware";
 const photoSizes = "(min-width: 1072px) 504px, (min-width: 640px) calc((100vw - 64px) / 2), calc(100vw - 32px)";
-const tapeRoutingImage = "/images/tape/ddr3-routing.webp";
+const tapeRoutingImage = "/images/tape/ddr3-fanout.webp";
 const tapeBoardImage = "/images/tape/tape-pcb.webp";
 
 const title = "Zane Grosse | zgro.net";
@@ -103,11 +103,11 @@ function TapePhoto() {
         aria-label="View the full-resolution TAPE DDR3 routing close-up"
       >
         <img
-          src="/images/tape/ddr3-routing-1080.webp"
-          srcSet={`/images/tape/ddr3-routing-560.webp 560w, /images/tape/ddr3-routing-1080.webp 1080w, ${tapeRoutingImage} 1728w`}
+          src="/images/tape/ddr3-fanout-1080.webp"
+          srcSet="/images/tape/ddr3-fanout-1080.webp 1080w, /images/tape/ddr3-fanout-2160.webp 2160w"
           sizes={photoSizes}
-          width="1728"
-          height="1600"
+          width="1080"
+          height="1000"
           decoding="async"
           alt="KiCad PCB Editor close-up of the DDR3 fanout between the memory footprint and the U7 FPGA on the TAPE board."
           className="block aspect-[27/25] w-full"

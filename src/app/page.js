@@ -6,8 +6,6 @@ import { getAllPosts } from "./lib/posts";
 
 const bringUpUrl = "/laser#power-and-first-firmware";
 const photoSizes = "(min-width: 1072px) 504px, (min-width: 640px) calc((100vw - 64px) / 2), calc(100vw - 32px)";
-const tapeRoutingImage = "/images/tape/ddr3-fanout.webp";
-const tapeBoardImage = "/images/tape/tape-pcb.webp";
 
 const title = "Zane Grosse | zgro.net";
 const description = "Projects and notes by Zane Grosse on electronics, optical communication, FPGAs, and language models.";
@@ -97,25 +95,18 @@ function LaserPhoto() {
 function TapePhoto() {
   return (
     <figure>
-      <a
-        href={tapeRoutingImage}
-        className="block focus-visible:outline-2 focus-visible:outline-offset-4"
-        aria-label="View the full-resolution TAPE DDR3 routing close-up"
-      >
-        <img
-          src="/images/tape/ddr3-fanout-1080.webp"
-          srcSet="/images/tape/ddr3-fanout-1080.webp 1080w, /images/tape/ddr3-fanout-2160.webp 2160w"
-          sizes={photoSizes}
-          width="1080"
-          height="1000"
-          decoding="async"
-          alt="KiCad PCB Editor close-up of the DDR3 fanout between the memory footprint and the U7 FPGA on the TAPE board."
-          className="block aspect-[27/25] w-full"
-        />
-      </a>
-      <figcaption className="mt-3 flex flex-wrap justify-between gap-x-4 gap-y-1 text-sm text-muted">
-        <span>Learning to route DDR3 while waiting on laser revision.</span>
-        <a href={tapeBoardImage} className="underline">Full TAPE board ↗</a>
+      <img
+        src="/images/tape/ddr3-fanout-1080.webp"
+        srcSet="/images/tape/ddr3-fanout-1080.webp 1080w, /images/tape/ddr3-fanout-2160.webp 2160w"
+        sizes={photoSizes}
+        width="1080"
+        height="1000"
+        decoding="async"
+        alt="KiCad PCB Editor close-up of the DDR3 fanout between the memory footprint and the U7 FPGA on the TAPE board."
+        className="block aspect-[27/25] w-full"
+      />
+      <figcaption className="mt-3 text-sm text-muted">
+        Learning to route DDR3 while waiting on laser revision.
       </figcaption>
     </figure>
   );

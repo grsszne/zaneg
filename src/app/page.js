@@ -35,7 +35,12 @@ export default function Home() {
           Zane Grosse
         </h1>
 
-        <section aria-label="Latest writing" className="grid items-start gap-x-8 gap-y-4 sm:grid-cols-2">
+        <div className="grid gap-x-8 gap-y-8 sm:grid-cols-2">
+          <LaserPhoto />
+          <TapeLayoutPhoto />
+        </div>
+
+        <section aria-label="Latest writing" className="mt-12 grid items-start gap-x-8 gap-y-4 sm:mt-14 sm:grid-cols-2">
           {posts.map((post) => (
             <article key={post.slug} className="min-w-0 border-t border-line">
               <Link href={post.url} className="group block py-6">
@@ -54,10 +59,7 @@ export default function Home() {
           ))}
         </section>
 
-        <div className="mt-8 grid items-start gap-x-8 gap-y-10 border-t border-line pt-8 sm:grid-cols-2">
-          <LaserPhoto />
-          <TapeGallery />
-        </div>
+        <TapeGallery />
       </main>
       <Footer />
     </>
@@ -78,7 +80,7 @@ function LaserPhoto() {
           sizes={photoSizes}
           width="1080"
           height="1440"
-          loading="lazy"
+          fetchPriority="high"
           decoding="async"
           alt="An STM32F723 board being programmed beside a laptop, with programming leads and a USB-C cable connected, illuminated by warm sunlight."
           className="block aspect-[27/25] w-full object-cover object-[center_55%]"
@@ -92,67 +94,97 @@ function LaserPhoto() {
   );
 }
 
+function TapeLayoutPhoto() {
+  return (
+    <figure>
+      <a href="/images/tape/board-layout-2160.webp" className="block cursor-zoom-in focus-visible:outline-2 focus-visible:outline-offset-4">
+        <img
+          src="/images/tape/board-layout-1080.webp"
+          srcSet="/images/tape/board-layout-1080.webp 1080w, /images/tape/board-layout-2160.webp 2160w"
+          sizes={photoSizes}
+          width="1080"
+          height="1000"
+          decoding="async"
+          alt="Upright KiCad views of TAPE in the standard layer colors. The entire M.2 card is at left and the DDR3L and FPGA footprints are enlarged at right."
+          className="block h-auto w-full"
+        />
+      </a>
+    </figure>
+  );
+}
+
+const tapePrints = [
+  {
+    file: "ddr3-copper",
+    alt: "Gold pad grids enter from opposite corners. Amber and teal traces weave between them on a deep green ground.",
+  },
+  {
+    file: "ddr3-data-fanout",
+    alt: "Parallel traces double back at the lower left. Cream pads and blue and coral traces sweep across indigo.",
+  },
+  {
+    file: "ddr3-address-fanout",
+    alt: "A diagonal band of traces crosses a field of cream pads on plum. Small repeating turns gather near the lower edge.",
+  },
+];
+
 const tapeDetails = [
   {
     file: "fpga-memory-layout",
-    caption: "FPGA fanout",
     alt: "Eight KiCad copper layers overlaid across the DDR3L memory on the left and the Artix-7 ball grid on the right.",
   },
   {
     file: "m2-pcie-routing",
-    caption: "PCIe pairs",
     alt: "Paired traces cross several copper layers on their way to the keyed M.2 edge connector.",
   },
   {
     file: "m2-assembly",
-    caption: "3D assembly",
     alt: "An oblique KiCad render of the full card, with the Artix-7 between the gold M.2 fingers and the DDR3L memory.",
   },
 ];
 
-function TapeImage({ file, alt, detail = false }) {
+const printSizes = "(min-width: 1072px) 339px, (min-width: 640px) calc((100vw - 56px) / 3), calc((100vw - 32px) * 0.78)";
+
+function TapeFigure({ image, print = false }) {
+  const { file, alt } = image;
   const base = `/images/tape/${file}`;
-  const previewWidth = detail ? 600 : 1080;
-  const sizes = detail
-    ? "(min-width: 1072px) 160px, (min-width: 640px) calc((100vw - 112px) / 6), calc((100vw - 56px) / 3)"
-    : photoSizes;
+  const previewWidth = print ? 1080 : 600;
 
   return (
-    <a href={`${base}-2400.webp`} className="block cursor-zoom-in focus-visible:outline-2 focus-visible:outline-offset-4">
-      <img
-        src={`${base}-${previewWidth}.webp`}
-        srcSet={`${base}-${previewWidth}.webp ${previewWidth}w, ${base}-2400.webp 2400w`}
-        sizes={sizes}
-        width="2400"
-        height="1600"
-        loading="lazy"
-        decoding="async"
-        alt={alt}
-        className="block h-auto w-full"
-      />
-    </a>
+    <figure className="min-w-0 snap-start">
+      <a href={`${base}-2400.webp`} className="block cursor-zoom-in focus-visible:outline-2 focus-visible:-outline-offset-2">
+        <img
+          src={`${base}-${previewWidth}.webp`}
+          srcSet={print ? `${base}-540.webp 540w, ${base}-1080.webp 1080w, ${base}-2400.webp 2400w` : undefined}
+          sizes={print ? printSizes : undefined}
+          width={previewWidth}
+          height={print ? 720 : 400}
+          loading="lazy"
+          decoding="async"
+          alt={alt}
+          className="block h-auto w-full"
+        />
+      </a>
+    </figure>
   );
 }
 
 function TapeGallery() {
   return (
-    <section id="tape-gallery" aria-labelledby="tape-heading" className="scroll-mt-20">
-      <TapeImage
-        file="ddr3-copper"
-        alt="Gold pads enter from opposite corners against dark green. Teal and amber traces bend into tight meanders between the two ball grids."
-      />
-      <h2 id="tape-heading" className="mt-3 text-lg font-medium">TAPE accelerator</h2>
-      <p className="mt-1 text-sm leading-relaxed text-muted">
-        I’m routing an eight-layer M.2 card for ternary inference. This KiCad detail shows four signal layers between the DDR3L memory and the Artix-7 FPGA.
-      </p>
-      <div className="mt-4 grid grid-cols-3 gap-3">
-        {tapeDetails.map(({ file, caption, alt }) => (
-          <figure key={file}>
-            <TapeImage file={file} alt={alt} detail />
-            <figcaption className="mt-2 text-sm text-muted">{caption}</figcaption>
-          </figure>
-        ))}
+    <section id="tape-gallery" aria-labelledby="tape-heading" className="mt-8 min-w-0 scroll-mt-20 border-t border-line pt-8">
+      <div className="flex items-baseline justify-between gap-4">
+        <h2 id="tape-heading" className="text-lg font-medium">TAPE copper layers</h2>
+        <a href="/images/tape/ddr3-triptych.webp" className="text-sm text-muted underline">View triptych</a>
       </div>
+      <div className="mt-4 grid grid-flow-col auto-cols-[78%] snap-x snap-proximity gap-3 overflow-x-auto pb-2 sm:grid-flow-row sm:auto-cols-auto sm:grid-cols-3 sm:overflow-visible sm:pb-0">
+        {tapePrints.map((image) => <TapeFigure key={image.file} image={image} print />)}
+      </div>
+      <details className="mt-4 text-sm text-muted">
+        <summary className="w-fit cursor-pointer">Layout and assembly views</summary>
+        <div className="mt-3 grid grid-cols-3 gap-3">
+          {tapeDetails.map((image) => <TapeFigure key={image.file} image={image} />)}
+        </div>
+      </details>
     </section>
   );
 }

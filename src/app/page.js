@@ -128,37 +128,21 @@ const tapePrints = [
   },
 ];
 
-const tapeDetails = [
-  {
-    file: "fpga-memory-layout",
-    alt: "Eight KiCad copper layers overlaid across the DDR3L memory on the left and the Artix-7 ball grid on the right.",
-  },
-  {
-    file: "m2-pcie-routing",
-    alt: "Paired traces cross several copper layers on their way to the keyed M.2 edge connector.",
-  },
-  {
-    file: "m2-assembly",
-    alt: "An oblique KiCad render of the full card, with the Artix-7 between the gold M.2 fingers and the DDR3L memory.",
-  },
-];
-
 const printSizes = "(min-width: 1072px) 339px, (min-width: 640px) calc((100vw - 56px) / 3), calc((100vw - 32px) * 0.78)";
 
-function TapeFigure({ image, print = false }) {
+function TapeFigure({ image }) {
   const { file, alt } = image;
   const base = `/images/tape/${file}`;
-  const previewWidth = print ? 1080 : 600;
 
   return (
     <figure className="min-w-0 snap-start">
       <a href={`${base}-2400.webp`} className="block cursor-zoom-in focus-visible:outline-2 focus-visible:-outline-offset-2">
         <img
-          src={`${base}-${previewWidth}.webp`}
-          srcSet={print ? `${base}-540.webp 540w, ${base}-1080.webp 1080w, ${base}-2400.webp 2400w` : undefined}
-          sizes={print ? printSizes : undefined}
-          width={previewWidth}
-          height={print ? 720 : 400}
+          src={`${base}-1080.webp`}
+          srcSet={`${base}-540.webp 540w, ${base}-1080.webp 1080w, ${base}-2400.webp 2400w`}
+          sizes={printSizes}
+          width="1080"
+          height="720"
           loading="lazy"
           decoding="async"
           alt={alt}
@@ -173,14 +157,8 @@ function TapeGallery() {
   return (
     <section id="tape-gallery" aria-label="TAPE gallery" className="mt-8 min-w-0 scroll-mt-20 border-t border-line pt-8">
       <div className="grid grid-flow-col auto-cols-[78%] snap-x snap-proximity gap-3 overflow-x-auto pb-2 sm:grid-flow-row sm:auto-cols-auto sm:grid-cols-3 sm:overflow-visible sm:pb-0">
-        {tapePrints.map((image) => <TapeFigure key={image.file} image={image} print />)}
+        {tapePrints.map((image) => <TapeFigure key={image.file} image={image} />)}
       </div>
-      <details className="mt-4 text-sm text-muted">
-        <summary className="w-fit cursor-pointer">Layout and assembly views</summary>
-        <div className="mt-3 grid grid-cols-3 gap-3">
-          {tapeDetails.map((image) => <TapeFigure key={image.file} image={image} />)}
-        </div>
-      </details>
     </section>
   );
 }

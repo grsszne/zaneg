@@ -171,12 +171,8 @@ function TapeFigure({ image, print = false }) {
 
 function TapeGallery() {
   return (
-    <section id="tape-gallery" aria-labelledby="tape-heading" className="mt-8 min-w-0 scroll-mt-20 border-t border-line pt-8">
-      <div className="flex items-baseline justify-between gap-4">
-        <h2 id="tape-heading" className="text-lg font-medium">TAPE copper layers</h2>
-        <a href="/images/tape/ddr3-triptych.webp" className="text-sm text-muted underline">View triptych</a>
-      </div>
-      <div className="mt-4 grid grid-flow-col auto-cols-[78%] snap-x snap-proximity gap-3 overflow-x-auto pb-2 sm:grid-flow-row sm:auto-cols-auto sm:grid-cols-3 sm:overflow-visible sm:pb-0">
+    <section id="tape-gallery" aria-label="TAPE gallery" className="mt-8 min-w-0 scroll-mt-20 border-t border-line pt-8">
+      <div className="grid grid-flow-col auto-cols-[78%] snap-x snap-proximity gap-3 overflow-x-auto pb-2 sm:grid-flow-row sm:auto-cols-auto sm:grid-cols-3 sm:overflow-visible sm:pb-0">
         {tapePrints.map((image) => <TapeFigure key={image.file} image={image} print />)}
       </div>
       <details className="mt-4 text-sm text-muted">

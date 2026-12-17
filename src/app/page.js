@@ -60,6 +60,21 @@ export default function Home() {
         </section>
 
         <TapeGallery />
+
+        <a
+          href="/images/lidar/rev-f-exploded.webp"
+          className="mt-3 block cursor-zoom-in focus-visible:outline-2 focus-visible:-outline-offset-2"
+        >
+          <img
+            src="/images/lidar/rev-f-exploded.webp"
+            width="1920"
+            height="1440"
+            loading="lazy"
+            decoding="async"
+            alt="Exploded view of my Rev F LiDAR scanner showing the sensor, circuit board, belt drive, and enclosure."
+            className="block h-auto w-full"
+          />
+        </a>
       </main>
       <Footer />
     </>

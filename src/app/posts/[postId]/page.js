@@ -12,7 +12,7 @@ export async function generateMetadata({ params }) {
   const { postId } = await params;
   const post = getPostBySlug(postId);
 
-  if (!post) {
+  if (!post || post.url !== `/posts/${postId}`) {
     return {
       title: "Post not found | zgro.net",
     };
@@ -28,7 +28,7 @@ export default async function PostPage({ params }) {
   const { postId } = await params;
   const post = getPostBySlug(postId);
 
-  if (!post) {
+  if (!post || post.url !== `/posts/${postId}`) {
     notFound();
   }
 

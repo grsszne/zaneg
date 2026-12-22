@@ -49,7 +49,7 @@ export function getPostBySlug(slug) {
 
   return {
     slug,
-    url: slug === "laser-sending-data-through-light" ? "/laser" : `/posts/${slug}`,
+    url: frontmatter.url ?? (slug === "laser-sending-data-through-light" ? "/laser" : `/posts/${slug}`),
     title: frontmatter.title,
     description: frontmatter.description,
     topics: (frontmatter.tags ?? "").split(",").map(tag => tag.trim()).filter(Boolean),

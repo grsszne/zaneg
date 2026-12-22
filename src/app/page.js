@@ -4,11 +4,11 @@ import Nav from "./components/nav";
 import PostTopics from "./components/post-topics";
 import { getAllPosts } from "./lib/posts";
 
+const title = "Zane Grosse | Embedded systems and projects";
+const description = "Zane Grosse’s project notes on building a laser data link and training a language model on texts from before 1876.";
+const benchPhoto = "https://www.zgro.net/images/laser/bring-up/stm32-first-program-1080.webp";
 const bringUpUrl = "/laser#power-and-first-firmware";
 const photoSizes = "(min-width: 1072px) 504px, (min-width: 640px) calc((100vw - 64px) / 2), calc(100vw - 32px)";
-
-const title = "Zane Grosse | zgro.net";
-const description = "Projects and notes by Zane Grosse on electronics, optical communication, FPGAs, and language models.";
 
 export const metadata = {
   title,
@@ -20,8 +20,9 @@ export const metadata = {
     url: "https://www.zgro.net/",
     siteName: "zgro.net",
     type: "website",
+    images: [{ url: benchPhoto, width: 1080, height: 1440, alt: "Programming my STM32F723 USB interface board" }],
   },
-  twitter: { card: "summary", title, description },
+  twitter: { card: "summary_large_image", title, description, images: [benchPhoto] },
 };
 
 export default function Home() {
@@ -44,9 +45,9 @@ export default function Home() {
           {posts.map((post) => (
             <article key={post.slug} className="min-w-0 border-t border-line">
               <Link href={post.url} className="group block py-6">
-                <div className="mb-3 text-sm text-muted">
-                  <time>{post.date}</time>
-                </div>
+                {post.date && (
+                  <time className="mb-3 block text-sm text-muted">{post.date}</time>
+                )}
                 <h2 className="text-2xl font-medium leading-snug group-hover:underline">
                   {post.title}
                 </h2>

@@ -1,0 +1,308 @@
+@font-face{font-family:Biroui;src:url("./fonts/i.woff") format("woff");font-display:block}
+@font-face{font-family:Birouii;src:url("./fonts/ii.woff") format("woff");font-display:block}
+@font-face{font-family:Birouiii;src:url("./fonts/iii.woff") format("woff");font-display:block}
+@font-face{font-family:Birouiv;src:url("./fonts/iv.woff") format("woff");font-display:block}
+@font-face{font-family:Birouv;src:url("./fonts/v.woff") format("woff");font-display:block}
+@font-face{font-family:Birouvi;src:url("./fonts/vi.woff") format("woff");font-display:block}
+@font-face{font-family:Birouvii;src:url("./fonts/vii.woff") format("woff");font-display:block}
+@font-face{font-family:Birouviii;src:url("./fonts/viii.woff") format("woff");font-display:block}
+@font-face{font-family:Birouix;src:url("./fonts/ix.woff") format("woff");font-display:block}
+@font-face{font-family:Biroux;src:url("./fonts/x.woff") format("woff");font-display:block}
+@font-face{font-family:Birouxi;src:url("./fonts/xi.woff") format("woff");font-display:block}
+@font-face{font-family:Birou1;src:url("./fonts/1.woff") format("woff");font-display:block}
+@font-face{font-family:Birou2;src:url("./fonts/2.woff") format("woff");font-display:block}
+@font-face{font-family:BirouFacsimile;src:url("./fonts/body.woff") format("woff");font-display:block}
+figure.br-leaf{container-type:inline-size;position:relative;margin:0 auto;width:100%;max-width:none;display:block;isolation:isolate;overflow:hidden;box-sizing:border-box;background:#fffdf7;color:#29251e;text-align:left;line-height:1;letter-spacing:0;word-spacing:0;user-select:text;-webkit-user-select:text;-webkit-text-size-adjust:none;text-size-adjust:none}
+.br-leaf .br-line{position:absolute;display:block;white-space:pre;font-family:var(--bf),monospace;letter-spacing:0;font-style:normal;font-weight:400;line-height:1;text-align:left;text-indent:0;word-spacing:0;text-decoration:none;text-transform:none;font-kerning:none;font-synthesis:none;text-rendering:geometricPrecision;pointer-events:none}
+.br-leaf .br-line>span{position:relative;display:inline;pointer-events:auto;font:inherit;font-size:1em;white-space:inherit;line-height:1;letter-spacing:0;color:inherit}
+.br-leaf .br-line>span.ws{display:inline-block;vertical-align:top}
+.br-leaf .br-line>span::selection{color:#12231d;background:#f6bb3660}
+.br-leaf .br-art{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.br-leaf .br-line>span.v1{font-feature-settings:"V001" 1}
+.br-leaf .br-line>span.v2{font-feature-settings:"V002" 1}
+.br-leaf .br-line>span.v3{font-feature-settings:"V003" 1}
+.br-leaf .br-line>span.v4{font-feature-settings:"V004" 1}
+.br-leaf .br-line>span.v5{font-feature-settings:"V005" 1}
+.br-leaf .br-line>span.v6{font-feature-settings:"V006" 1}
+.br-leaf .br-line>span.v7{font-feature-settings:"V007" 1}
+.br-leaf .br-line>span.v8{font-feature-settings:"V008" 1}
+.br-leaf .br-line>span.v9{font-feature-settings:"V009" 1}
+.br-leaf .br-line>span.v10{font-feature-settings:"V010" 1}
+.br-leaf .br-line>span.v11{font-feature-settings:"V011" 1}
+.br-leaf .br-line>span.v12{font-feature-settings:"V012" 1}
+.br-leaf .br-line>span.v13{font-feature-settings:"V013" 1}
+.br-leaf .br-line>span.v14{font-feature-settings:"V014" 1}
+.br-leaf .br-line>span.v15{font-feature-settings:"V015" 1}
+.br-leaf .br-line>span.v16{font-feature-settings:"V016" 1}
+.br-leaf .br-line>span.v17{font-feature-settings:"V017" 1}
+.br-leaf .br-line>span.v18{font-feature-settings:"V018" 1}
+.br-leaf .br-line>span.v19{font-feature-settings:"V019" 1}
+.br-leaf .br-line>span.v20{font-feature-settings:"V020" 1}
+.br-leaf .br-line>span.v21{font-feature-settings:"V021" 1}
+.br-leaf .br-line>span.v22{font-feature-settings:"V022" 1}
+.br-leaf .br-line>span.v23{font-feature-settings:"V023" 1}
+.br-leaf .br-line>span.v24{font-feature-settings:"V024" 1}
+.br-leaf .br-line>span.v25{font-feature-settings:"V025" 1}
+.br-leaf .br-line>span.v26{font-feature-settings:"V026" 1}
+.br-leaf .br-line>span.v27{font-feature-settings:"V027" 1}
+.br-leaf .br-line>span.v28{font-feature-settings:"V028" 1}
+.br-leaf .br-line>span.v29{font-feature-settings:"V029" 1}
+.br-leaf .br-line>span.v30{font-feature-settings:"V030" 1}
+.br-leaf .br-line>span.v31{font-feature-settings:"V031" 1}
+.br-leaf .br-line>span.v32{font-feature-settings:"V032" 1}
+.br-leaf .br-line>span.v33{font-feature-settings:"V033" 1}
+.br-leaf .br-line>span.v34{font-feature-settings:"V034" 1}
+.br-leaf .br-line>span.v35{font-feature-settings:"V035" 1}
+.br-leaf .br-line>span.v36{font-feature-settings:"V036" 1}
+.br-leaf .br-line>span.v37{font-feature-settings:"V037" 1}
+.br-leaf .br-line>span.v38{font-feature-settings:"V038" 1}
+.br-leaf .br-line>span.v39{font-feature-settings:"V039" 1}
+.br-leaf .br-line>span.v40{font-feature-settings:"V040" 1}
+.br-leaf .br-line>span.v41{font-feature-settings:"V041" 1}
+.br-leaf .br-line>span.v42{font-feature-settings:"V042" 1}
+.br-leaf .br-line>span.v43{font-feature-settings:"V043" 1}
+.br-leaf .br-line>span.v44{font-feature-settings:"V044" 1}
+.br-leaf .br-line>span.v45{font-feature-settings:"V045" 1}
+.br-leaf .br-line>span.v46{font-feature-settings:"V046" 1}
+.br-leaf .br-line>span.v47{font-feature-settings:"V047" 1}
+.br-leaf .br-line>span.v48{font-feature-settings:"V048" 1}
+.br-leaf .br-line>span.v49{font-feature-settings:"V049" 1}
+.br-leaf .br-line>span.v50{font-feature-settings:"V050" 1}
+.br-leaf .br-line>span.v51{font-feature-settings:"V051" 1}
+.br-leaf .br-line>span.v52{font-feature-settings:"V052" 1}
+.br-leaf .br-line>span.v53{font-feature-settings:"V053" 1}
+.br-leaf .br-line>span.v54{font-feature-settings:"V054" 1}
+.br-leaf .br-line>span.v55{font-feature-settings:"V055" 1}
+.br-leaf .br-line>span.v56{font-feature-settings:"V056" 1}
+.br-leaf .br-line>span.v57{font-feature-settings:"V057" 1}
+.br-leaf .br-line>span.v58{font-feature-settings:"V058" 1}
+.br-leaf .br-line>span.v59{font-feature-settings:"V059" 1}
+.br-leaf .br-line>span.v60{font-feature-settings:"V060" 1}
+.br-leaf .br-line>span.v61{font-feature-settings:"V061" 1}
+.br-leaf .br-line>span.v62{font-feature-settings:"V062" 1}
+.br-leaf .br-line>span.v63{font-feature-settings:"V063" 1}
+.br-leaf .br-line>span.v64{font-feature-settings:"V064" 1}
+.br-leaf .br-line>span.v65{font-feature-settings:"V065" 1}
+.br-leaf .br-line>span.v66{font-feature-settings:"V066" 1}
+.br-leaf .br-line>span.v67{font-feature-settings:"V067" 1}
+.br-leaf .br-line>span.v68{font-feature-settings:"V068" 1}
+.br-leaf .br-line>span.v69{font-feature-settings:"V069" 1}
+.br-leaf .br-line>span.v70{font-feature-settings:"V070" 1}
+.br-leaf .br-line>span.v71{font-feature-settings:"V071" 1}
+.br-leaf .br-line>span.v72{font-feature-settings:"V072" 1}
+.br-leaf .br-line>span.v73{font-feature-settings:"V073" 1}
+.br-leaf .br-line>span.v74{font-feature-settings:"V074" 1}
+.br-leaf .br-line>span.v75{font-feature-settings:"V075" 1}
+.br-leaf .br-line>span.v76{font-feature-settings:"V076" 1}
+.br-leaf .br-line>span.v77{font-feature-settings:"V077" 1}
+.br-leaf .br-line>span.v78{font-feature-settings:"V078" 1}
+.br-leaf .br-line>span.v79{font-feature-settings:"V079" 1}
+.br-leaf .br-line>span.v80{font-feature-settings:"V080" 1}
+.br-leaf .br-line>span.v81{font-feature-settings:"V081" 1}
+.br-leaf .br-line>span.v82{font-feature-settings:"V082" 1}
+.br-leaf .br-line>span.v83{font-feature-settings:"V083" 1}
+.br-leaf .br-line>span.v84{font-feature-settings:"V084" 1}
+.br-leaf .br-line>span.v85{font-feature-settings:"V085" 1}
+.br-leaf .br-line>span.v86{font-feature-settings:"V086" 1}
+.br-leaf .br-line>span.v87{font-feature-settings:"V087" 1}
+.br-leaf .br-line>span.v88{font-feature-settings:"V088" 1}
+.br-leaf .br-line>span.v89{font-feature-settings:"V089" 1}
+.br-leaf .br-line>span.v90{font-feature-settings:"V090" 1}
+.br-leaf .br-line>span.v91{font-feature-settings:"V091" 1}
+.br-leaf .br-line>span.v92{font-feature-settings:"V092" 1}
+.br-leaf .br-line>span.v93{font-feature-settings:"V093" 1}
+.br-leaf .br-line>span.v94{font-feature-settings:"V094" 1}
+.br-leaf .br-line>span.v95{font-feature-settings:"V095" 1}
+.br-leaf .br-line>span.v96{font-feature-settings:"V096" 1}
+.br-leaf .br-line>span.v97{font-feature-settings:"V097" 1}
+.br-leaf .br-line>span.v98{font-feature-settings:"V098" 1}
+.br-leaf .br-line>span.v99{font-feature-settings:"V099" 1}
+.br-leaf .br-line>span.v100{font-feature-settings:"V100" 1}
+.br-leaf .br-line>span.v101{font-feature-settings:"V101" 1}
+.br-leaf .br-line>span.v102{font-feature-settings:"V102" 1}
+.br-leaf .br-line>span.v103{font-feature-settings:"V103" 1}
+.br-leaf .br-line>span.v104{font-feature-settings:"V104" 1}
+.br-leaf .br-line>span.v105{font-feature-settings:"V105" 1}
+.br-leaf .br-line>span.v106{font-feature-settings:"V106" 1}
+.br-leaf .br-line>span.v107{font-feature-settings:"V107" 1}
+.br-leaf .br-line>span.v108{font-feature-settings:"V108" 1}
+.br-leaf .br-line>span.v109{font-feature-settings:"V109" 1}
+.br-leaf .br-line>span.v110{font-feature-settings:"V110" 1}
+.br-leaf .br-line>span.v111{font-feature-settings:"V111" 1}
+.br-leaf .br-line>span.v112{font-feature-settings:"V112" 1}
+.br-leaf .br-line>span.v113{font-feature-settings:"V113" 1}
+.br-leaf .br-line>span.v114{font-feature-settings:"V114" 1}
+.br-leaf .br-line>span.v115{font-feature-settings:"V115" 1}
+.br-leaf .br-line>span.v116{font-feature-settings:"V116" 1}
+.br-leaf .br-line>span.v117{font-feature-settings:"V117" 1}
+.br-leaf .br-line>span.v118{font-feature-settings:"V118" 1}
+.br-leaf .br-line>span.v119{font-feature-settings:"V119" 1}
+.br-leaf .br-line>span.v120{font-feature-settings:"V120" 1}
+.br-leaf .br-line>span.v121{font-feature-settings:"V121" 1}
+.br-leaf .br-line>span.v122{font-feature-settings:"V122" 1}
+.br-leaf .br-line>span.v123{font-feature-settings:"V123" 1}
+.br-leaf .br-line>span.v124{font-feature-settings:"V124" 1}
+.br-leaf .br-line>span.v125{font-feature-settings:"V125" 1}
+.br-leaf .br-line>span.v126{font-feature-settings:"V126" 1}
+.br-leaf .br-line>span.v127{font-feature-settings:"V127" 1}
+.br-leaf .br-line>span.v128{font-feature-settings:"V128" 1}
+.br-leaf .br-line>span.v129{font-feature-settings:"V129" 1}
+.br-leaf .br-line>span.v130{font-feature-settings:"V130" 1}
+.br-leaf .br-line>span.v131{font-feature-settings:"V131" 1}
+.br-leaf .br-line>span.v132{font-feature-settings:"V132" 1}
+.br-leaf .br-line>span.v133{font-feature-settings:"V133" 1}
+.br-leaf .br-line>span.v134{font-feature-settings:"V134" 1}
+.br-leaf .br-line>span.v135{font-feature-settings:"V135" 1}
+.br-leaf .br-line>span.v136{font-feature-settings:"V136" 1}
+.br-leaf .br-line>span.v137{font-feature-settings:"V137" 1}
+.br-leaf .br-line>span.v138{font-feature-settings:"V138" 1}
+.br-leaf .br-line>span.v139{font-feature-settings:"V139" 1}
+.br-leaf .br-line>span.v140{font-feature-settings:"V140" 1}
+.br-leaf .br-line>span.v141{font-feature-settings:"V141" 1}
+.br-leaf .br-line>span.v142{font-feature-settings:"V142" 1}
+.br-leaf .br-line>span.v143{font-feature-settings:"V143" 1}
+.br-leaf .br-line>span.v144{font-feature-settings:"V144" 1}
+.br-leaf .br-line>span.v145{font-feature-settings:"V145" 1}
+.br-leaf .br-line>span.v146{font-feature-settings:"V146" 1}
+.br-leaf .br-line>span.v147{font-feature-settings:"V147" 1}
+.br-leaf .br-line>span.v148{font-feature-settings:"V148" 1}
+.br-leaf .br-line>span.v149{font-feature-settings:"V149" 1}
+.br-leaf .br-line>span.v150{font-feature-settings:"V150" 1}
+.br-leaf .br-line>span.v151{font-feature-settings:"V151" 1}
+.br-leaf .br-line>span.v152{font-feature-settings:"V152" 1}
+.br-leaf .br-line>span.v153{font-feature-settings:"V153" 1}
+.br-leaf .br-line>span.v154{font-feature-settings:"V154" 1}
+.br-leaf .br-line>span.v155{font-feature-settings:"V155" 1}
+.br-leaf .br-line>span.v156{font-feature-settings:"V156" 1}
+.br-leaf .br-line>span.v157{font-feature-settings:"V157" 1}
+.br-leaf .br-line>span.v158{font-feature-settings:"V158" 1}
+.br-leaf .br-line>span.v159{font-feature-settings:"V159" 1}
+.br-leaf .br-line>span.v160{font-feature-settings:"V160" 1}
+.br-leaf .br-line>span.v161{font-feature-settings:"V161" 1}
+.br-leaf .br-line>span.v162{font-feature-settings:"V162" 1}
+.br-leaf .br-line>span.v163{font-feature-settings:"V163" 1}
+.br-leaf .br-line>span.v164{font-feature-settings:"V164" 1}
+.br-leaf .br-line>span.v165{font-feature-settings:"V165" 1}
+.br-leaf .br-line>span.v166{font-feature-settings:"V166" 1}
+.br-leaf .br-line>span.v167{font-feature-settings:"V167" 1}
+.br-leaf .br-line>span.v168{font-feature-settings:"V168" 1}
+.br-leaf .br-line>span.v169{font-feature-settings:"V169" 1}
+.br-leaf .br-line>span.v170{font-feature-settings:"V170" 1}
+.br-leaf .br-line>span.v171{font-feature-settings:"V171" 1}
+.br-leaf .br-line>span.v172{font-feature-settings:"V172" 1}
+.br-leaf .br-line>span.v173{font-feature-settings:"V173" 1}
+.br-leaf .br-line>span.v174{font-feature-settings:"V174" 1}
+.br-leaf .br-line>span.v175{font-feature-settings:"V175" 1}
+.br-leaf .br-line>span.v176{font-feature-settings:"V176" 1}
+.br-leaf .br-line>span.v177{font-feature-settings:"V177" 1}
+.br-leaf .br-line>span.v178{font-feature-settings:"V178" 1}
+.br-leaf .br-line>span.v179{font-feature-settings:"V179" 1}
+.br-leaf .br-line>span.v180{font-feature-settings:"V180" 1}
+.br-leaf .br-line>span.v181{font-feature-settings:"V181" 1}
+.br-leaf .br-line>span.v182{font-feature-settings:"V182" 1}
+.br-leaf .br-line>span.v183{font-feature-settings:"V183" 1}
+.br-leaf .br-line>span.v184{font-feature-settings:"V184" 1}
+.br-leaf .br-line>span.v185{font-feature-settings:"V185" 1}
+.br-leaf .br-line>span.v186{font-feature-settings:"V186" 1}
+.br-leaf .br-line>span.v187{font-feature-settings:"V187" 1}
+.br-leaf .br-line>span.v188{font-feature-settings:"V188" 1}
+.br-leaf .br-line>span.v189{font-feature-settings:"V189" 1}
+.br-leaf .br-line>span.v190{font-feature-settings:"V190" 1}
+.br-leaf .br-line>span.v191{font-feature-settings:"V191" 1}
+.br-leaf .br-line>span.v192{font-feature-settings:"V192" 1}
+.br-leaf .br-line>span.v193{font-feature-settings:"V193" 1}
+.br-leaf .br-line>span.v194{font-feature-settings:"V194" 1}
+.br-leaf .br-line>span.v195{font-feature-settings:"V195" 1}
+.br-leaf .br-line>span.v196{font-feature-settings:"V196" 1}
+.br-leaf .br-line>span.v197{font-feature-settings:"V197" 1}
+.br-leaf .br-line>span.v198{font-feature-settings:"V198" 1}
+.br-leaf .br-line>span.v199{font-feature-settings:"V199" 1}
+.br-leaf .br-line>span.v200{font-feature-settings:"V200" 1}
+.br-leaf .br-line>span.v201{font-feature-settings:"V201" 1}
+.br-leaf .br-line>span.v202{font-feature-settings:"V202" 1}
+.br-leaf .br-line>span.v203{font-feature-settings:"V203" 1}
+.br-leaf .br-line>span.v204{font-feature-settings:"V204" 1}
+.br-leaf .br-line>span.v205{font-feature-settings:"V205" 1}
+.br-leaf .br-line>span.v206{font-feature-settings:"V206" 1}
+.br-leaf .br-line>span.v207{font-feature-settings:"V207" 1}
+.br-leaf .br-line>span.v208{font-feature-settings:"V208" 1}
+.br-leaf .br-line>span.v209{font-feature-settings:"V209" 1}
+.br-leaf .br-line>span.v210{font-feature-settings:"V210" 1}
+.br-leaf .br-line>span.v211{font-feature-settings:"V211" 1}
+.br-leaf .br-line>span.v212{font-feature-settings:"V212" 1}
+.br-leaf .br-line>span.v213{font-feature-settings:"V213" 1}
+.br-leaf .br-line>span.v214{font-feature-settings:"V214" 1}
+.br-leaf .br-line>span.v215{font-feature-settings:"V215" 1}
+.br-leaf .br-line>span.v216{font-feature-settings:"V216" 1}
+.br-leaf .br-line>span.v217{font-feature-settings:"V217" 1}
+.br-leaf .br-line>span.v218{font-feature-settings:"V218" 1}
+.br-leaf .br-line>span.v219{font-feature-settings:"V219" 1}
+.br-leaf .br-line>span.v220{font-feature-settings:"V220" 1}
+.br-leaf .br-line>span.v221{font-feature-settings:"V221" 1}
+.br-leaf .br-line>span.v222{font-feature-settings:"V222" 1}
+.br-leaf .br-line>span.v223{font-feature-settings:"V223" 1}
+.br-leaf .br-line>span.v224{font-feature-settings:"V224" 1}
+.br-leaf .br-line>span.v225{font-feature-settings:"V225" 1}
+.br-leaf .br-line>span.v226{font-feature-settings:"V226" 1}
+.br-leaf .br-line>span.v227{font-feature-settings:"V227" 1}
+.br-leaf .br-line>span.v228{font-feature-settings:"V228" 1}
+.br-leaf .br-line>span.v229{font-feature-settings:"V229" 1}
+.br-leaf .br-line>span.v230{font-feature-settings:"V230" 1}
+.br-leaf .br-line>span.v231{font-feature-settings:"V231" 1}
+.br-leaf .br-line>span.v232{font-feature-settings:"V232" 1}
+.br-leaf .br-line>span.v233{font-feature-settings:"V233" 1}
+.br-leaf .br-line>span.v234{font-feature-settings:"V234" 1}
+.br-leaf .br-line>span.v235{font-feature-settings:"V235" 1}
+.br-leaf .br-line>span.v236{font-feature-settings:"V236" 1}
+.br-leaf .br-line>span.v237{font-feature-settings:"V237" 1}
+.br-leaf .br-line>span.v238{font-feature-settings:"V238" 1}
+.br-leaf .br-line>span.v239{font-feature-settings:"V239" 1}
+.br-leaf .br-line>span.v240{font-feature-settings:"V240" 1}
+
+.birou-folio{position:relative;display:block;isolation:isolate;container-type:inline-size;width:100%;max-width:none;margin:0 auto;aspect-ratio:5/8;background:#fffdf7;color:#29251e;user-select:text;text-align:left;box-sizing:border-box;font-weight:400;letter-spacing:normal;text-transform:none;font-style:normal;text-rendering:geometricPrecision;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+
+.birou-folio *{box-sizing:border-box}
+.birou-folio .birou-text{position:absolute;inset:0;font-family:BirouFacsimile,monospace;text-align:left;text-indent:0;word-spacing:0;font-size:var(--size);line-height:1.51;font-weight:400;font-synthesis:none;font-kerning:none;font-variant-ligatures:none;white-space:normal;color:inherit;letter-spacing:0}
+
+.birou-folio .b-line{display:block;height:1.51em;margin:0;white-space:pre;line-height:inherit;letter-spacing:inherit;font:inherit}
+
+.birou-folio .b-indent{padding-left:3em}
+.birou-folio .b-gap{margin-top:1.51em}
+.birou-folio .b-blank{height:1.51em;display:block}
+
+.birou-folio u{text-decoration:underline;text-underline-offset:.142em;text-decoration-thickness:.082em;text-decoration-skip-ink:none;text-decoration-color:currentColor}
+
+.birou-folio .b-hand{font-feature-settings:"dlig" 1;font-variant-ligatures:discretionary-ligatures}
+
+.birou-folio .b-folio{position:absolute;line-height:1;font-weight:400;user-select:none}
+
+.birou-folio .b-head{position:absolute;display:block;font-size:26.9cqw;line-height:1}
+
+.birou-folio .b-add{display:inline-block;vertical-align:baseline;position:relative;width:.04em;line-height:0;top:-.83em;left:-.35em;font-size:.77em}
+
+.birou-folio .b-add:after{content:"";position:absolute;top:-.04em;left:.34em;background:currentColor;width:.082em;height:1.07em;transform:rotate(6deg)}
+
+.birou-folio .b-raised{display:inline-block;position:relative;top:.04em;font-size:1.21em;line-height:0;vertical-align:baseline}
+
+.birou-folio .b-a{display:inline-block;line-height:0;vertical-align:baseline;margin-left:-.33em}
+
+.birou-folio ::selection{color:#161d19;background:#ecd8a9}
+
+@media print{.birou-folio{box-shadow:none}
+}
+
+
+.br-leaf .br-line{margin:0;padding:0;border:none}
+.br-leaf .br-line>span.ws{position:relative;top:0;white-space:pre}
+.br-leaf .br-line[data-number],.birou-folio .b-folio{user-select:none;-webkit-user-select:none}
+.birou-folio .b-line{word-spacing:0;text-indent:0;text-align:left;letter-spacing:0;text-transform:none}
+.birou-folio .b-line .b-join{display:inline-block;line-height:0;vertical-align:baseline;transform:scaleX(.9);transform-origin:left;margin-right:-.15em}
+.birou-folio .b-line .b-y{letter-spacing:-.07em}
+.birou-folio .b-line .b-short{display:inline-block;width:.045em}
+.birou-folio .b-line .b-hand-size{display:inline-block;vertical-align:baseline;line-height:0;transform:scaleY(1.18);transform-origin:bottom}
+
+.birou-folio .b-line.b-inset{padding-left:var(--inset)}
+.birou-folio .b-line.b-verse{height:1.08em;line-height:1.08}
+.birou-folio .b-hand[lang="el"]{font-size:1em}
+.readingtext .birou-verses{margin:1em 0;padding-left:1.35em}
+.readingtext .birou-verses p{margin:.7em 0}

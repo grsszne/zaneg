@@ -20,7 +20,7 @@ export default function Blog() {
           {posts.map((post) => (
             <article key={post.slug} className="border-b border-line py-6">
               <Link href={post.url} className="group block">
-                <time className="text-sm text-muted">{post.date}</time>
+                {post.date && <time className="text-sm text-muted">{post.date}</time>}
                 <h2 className="mt-2 text-xl font-medium group-hover:underline">
                   {post.title}
                 </h2>

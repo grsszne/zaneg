@@ -3,6 +3,7 @@ title: "GPT-0.1875: Training a Language Model Before Modern Physics"
 description: "A GPT-2 Class, 112M param model trained only on corpus before 1 January, 1876."
 date: "June 2026 AD"
 order: 2
+tags: "Pretraining, Language models"
 ---
 
 ## Introduction
